@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Form</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+    
+    <h2 style="text-align: center; color: red;">Edit Post</h2>
+    <form method="POST" action="/post/<%=content.id%>?_method=PATCH">
+
+        <div class="newpost">
+            <h3>User : <%= content.uname %></h3>
+            <h3>Id : <%= content.id %></h3>
+            <hr>
+            <h3>Edit Content</h3><textarea rows="10" cols="100" name="content"><%= content.content %></textarea>
+                <br>
+                <br>
+                <button>Submit</button>
+                <br>
+                <br>
+                <br>
+        </div>
+
+    </form>
+
+</body>
+</html>
